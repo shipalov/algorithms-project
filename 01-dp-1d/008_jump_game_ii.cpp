@@ -1,4 +1,8 @@
 // https://leetcode.com/problems/jump-game-ii/
+// Сложность: Medium
+// Состояние: dp[i] — минимальное количество прыжков до i-го индекса
+// Переход: dp[j] = min(dp[j], dp[i] + 1) для j от i + 1 до min(i + nums[i], n - 1)
+// База: dp[0] = 0 (остальные инициализированы 1e9)
 
 class Solution {
 public:
