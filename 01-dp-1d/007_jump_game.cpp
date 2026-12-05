@@ -1,4 +1,8 @@
 // https://leetcode.com/problems/jump-game/
+// Сложность: Medium
+// Состояние: dp[i] — можно ли добраться до i-го индекса
+// Переход: если dp[i] == true, то dp[j] = true для j от i + 1 до min(i + nums[i], n - 1)
+// База: dp[0] = true (остальные инициализированы false)
 
 class Solution {
 public:
