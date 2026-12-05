@@ -1,4 +1,7 @@
 // https://atcoder.jp/contests/dp/tasks/dp_b
+// Состояние: dp[i] — минимальная стоимость добраться до i-го камня
+// Переход: dp[j] = min(dp[j], dp[i] + abs(h[i] - h[j])) для j от i + 1 до min(n - 1, i + k)
+// База: dp[0] = 0 (остальные инициализированы 1e9)
 
 #include <iostream>
 #include <vector>
