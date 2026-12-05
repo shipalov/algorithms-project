@@ -1,4 +1,8 @@
 // https://leetcode.com/problems/fibonacci-number/
+// Сложность: Easy
+// Состояние: dp[i] — i-е число Фибоначчи
+// Переход: dp[i] = dp[i - 1] + dp[i - 2]
+// База: dp[0] = 0, dp[1] = 1
 
 class Solution {
 public:
