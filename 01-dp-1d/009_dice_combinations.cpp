@@ -1,4 +1,7 @@
 // https://cses.fi/problemset/task/1633
+// Состояние: dp[i] — количество способов набрать сумму i (по модулю 10^9 + 7)
+// Переход: dp[i + j] = (dp[i + j] + dp[i]) % mod для j от 1 до 6 (при i + j <= n)
+// База: dp[0] = 1 (остальные изначально 0)
 
 #include <iostream>
 #include <vector>
